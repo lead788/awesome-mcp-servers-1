@@ -422,6 +422,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Tools for identity and access management. Enables user authentication, authorization.
 
 - <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Keycloak_Logo.png" height="14"/> [Keycloak](https://github.com/ChristophEnglisch/keycloak-model-context-protocol) - MCP server implementation for managing Keycloak users, groups, and realms using natural language queries.
+- <img src="https://cdn.simpleicons.org/openid/F78C40" height="14"/> [APICK](https://github.com/lead788/apick-mcp) - Korean ID document verification (resident ID, driver license, passport, foreigner ID), real-name checks and OCR, plus business lookup, parcel tracking, registry and more. 332 tools; remote server at https://apick.app/mcp/all, API key required
 
 <br />
 
